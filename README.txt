@@ -18,6 +18,10 @@ Files
   weeks/week3.js       Week 3 content
   weeks/week4.js       Week 4 content (Network Security)
   weeks/week5.js       Week 5 content (Malware and Web Application Security)
+  weeks/week7.js       Week 7 content (Threat Modelling and Attack Frameworks): notes, quiz, practice,
+                       glossary and checklist only, no hands-on lab
+  weeks/week8.js       Week 8 content (Human-Centred Security): notes, quiz, practice, glossary and checklist
+                       only, no hands-on lab. There is no Week 6 file, so the vault ring skips from 5 to 7.
   vendor/three.min.js  three.js r128 (the 3D library), so the vault works offline
 
 The Hands-on tab (one per week)
